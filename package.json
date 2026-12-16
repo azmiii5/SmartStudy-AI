@@ -1,0 +1,14 @@
+{
+  "name": "smartstudy-ai",
+  "version": "1.0.0",
+  "private": true,
+  "description": "SmartStudy AI - Personalized EdTech learning platform powered by OpenRouter & Supabase",
+  "scripts": {
+    "install:all": "npm install --prefix client && npm install --prefix server",
+    "dev:client": "npm run dev --prefix client",
+    "dev:server": "npm run dev --prefix server",
+    "build": "npm run build --prefix server && npm run build --prefix client",
+    "typecheck": "npm run typecheck --prefix server && npm run typecheck --prefix client",
+    "test": "npm test --prefix server && npm test --prefix client"
+  }
+}
